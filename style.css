@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e8f0ee;color:#10302e;font:16px/1.5 system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:1.25rem 1rem;display:grid;gap:.9rem}
+h1{margin:0;font-size:1.5rem}
+button{font:600 1rem system-ui,sans-serif;color:#10302e;background:#fff;border:1px solid #c4d6d2;border-radius:99px;padding:.55rem 1rem;cursor:pointer}
+button:disabled{opacity:.45}
+.dir{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;text-align:center;font-weight:800}
+.opsi{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.25rem}
+#mic{justify-self:center;width:7rem;height:7rem;border:0;background:#ffb21c}
+#mic.on{box-shadow:0 0 0 12px #ffb21c55}
+#status{margin:0;min-height:1.5em;text-align:center}
+textarea,#hasil{width:100%;min-height:7rem;border:0;border-radius:18px;padding:1rem;font:1.15rem/1.45 system-ui,sans-serif}
+#hasil{background:#10504a;color:#f2fbf8;white-space:pre-wrap}
+#hasil small{display:block;opacity:.75}
+#hasil div{margin-bottom:.6rem}
+#pratinjau{margin:0;opacity:.7;font-style:italic}

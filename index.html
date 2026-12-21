@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penerjemah Suara Inggris–Indonesia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Penerjemah suara</h1>
+  <div class="dir"><span id="dari"></span><button id="tukar" aria-label="Tukar arah bahasa">⇄</button><span id="ke"></span></div>
+  <div class="opsi">
+    <label><input type="radio" name="mode" value="kalimat" checked> Per kalimat (langsung)</label>
+    <label><input type="radio" name="mode" value="paragraf"> Per paragraf (setelah selesai)</label>
+  </div>
+  <div class="opsi">
+    <label><input type="checkbox" id="voice" checked> Pakai suara (gunakan earphone)</label>
+  </div>
+  <button id="mic">Bicara</button>
+  <p id="status" role="status"></p>
+  <textarea id="teks" aria-label="Teks asal" placeholder="Bicara atau ketik di sini"></textarea>
+  <button id="terjemah">Terjemahkan</button>
+  <div id="hasil" aria-live="polite"></div>
+  <p id="pratinjau"></p>
+  <button id="dengar">Dengarkan</button>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
